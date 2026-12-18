@@ -1,4 +1,4 @@
-# Jester PDF 0.18.0: Help
+# Jester PDF 0.18.1: Help
 
 ## Getting started
 
@@ -865,7 +865,7 @@ Jester itself sends nothing anywhere. When an AI app uses Jester, the AI app get
 
 That tool (for example Compare, redaction or Bates numbers) needs Jester Pro. Jester changed nothing and showed its Upgrade screen.
 If you want it: press Buy Jester Pro… on the Upgrade screen. The checkout opens in your web browser; you pay there yourself.
-On the thank-you page press Open in Jester. Jester asks “Turn on Jester Pro on this PC…?”: press Turn on Jester Pro. (Or paste the key from the e-mail into the Upgrade screen.)
+On the thank-you page press Open in Jester. Jester asks “Turn on your purchase on this PC…?”: press Turn on. (Or paste the key from the e-mail into the Upgrade screen.)
 Tell the AI app to carry on. It has been waiting for Pro and retries the tool.
 The AI app never pays, never opens the checkout and never sees your licence key.
 
@@ -890,9 +890,10 @@ Pro is bought once and used for life on up to 3 devices. There is no account and
 Jester Pro is bought once: one licence works on up to 3 devices (for example two PCs and your phone), for life. There is no account and no subscription.
 Settings → Jester Free → Upgrade to Pro… (or click any tool with a PRO tag), then press Buy Jester Pro…
 Pay in the checkout that opens in your web browser (payments are handled by Dodo Payments, the seller of record).
-On the thank-you page press Open in Jester, and in Jester press Turn on Jester Pro. Your licence key also comes by e-mail.
+On the thank-you page press Open in Jester, and in Jester press Turn on. Your licence key also comes by e-mail.
 Or paste the key from the e-mail into the Upgrade screen and press Use this key.
-Jester checks the key online once on each PC (this PC becomes one of the licence’s 3 devices), then works offline. Settings then says Jester Pro, with the last four characters of your key.
+Jester checks the key online once on each PC (this PC becomes one of the licence’s 3 devices), then works offline. Settings then says Jester Pro, licensed to the name on the order, with the last four characters of your key.
+A licence is for the person or organisation that bought it and can’t be resold or passed on (see the licence terms on the Jester PDF website).
 For several people, press Office packs… on the Upgrade screen: packs of 5, 10, 25 or 100 licences, each for 3 devices (see “Jester Pro for an office”).
 Keep the e-mail with your key. You need it to turn Pro on on a new PC.
 
@@ -906,7 +907,7 @@ A key starting JESTER-PRO1 (given for special cases) isn’t counted: Settings �
 
 ### Jester Pro for an office (licence packs and deploying keys)
 
-Office packs are sold on the Jester PDF website (Upgrade screen → Office packs…): 5, 10, 25 or 100 licences, each licence for 3 devices. One licence on 10 PCs doesn’t work: each PC takes one of the licence’s devices, and when they are used up the next PC stays Jester Free.
+Office packs are sold on the Jester PDF website (Upgrade screen → Office packs…): 5, 10, 25 or 100 licences, each licence for 3 devices. One licence on 10 PCs doesn’t work: each PC takes one of the licence’s devices, and when they are used up the next PC stays Jester Free. A pack is for the buying organisation’s own staff and can’t be resold.
 Deploy the keys (IT)
 Put the licence keys in a text file, one per line (lines starting # are notes): licence-keys.txt.
 Copy it to C:\ProgramData\Jester\licence-keys.txt on each PC (Group Policy, Intune or any software tool).
@@ -948,6 +949,7 @@ Check that both are on the same Wi-Fi (not a guest network), that pairing is tur
 Settings → Look: Utopia (carbon, aluminium and leather, with the zoom dial and Toolbar light knob) or Classic (plain).
 Settings → Appearance (Classic look): Same as Windows, Light or Dark.
 Lift and glow: buttons lift and glow when you point at them; untick for buttons that stay still.
+Some looks may be sold separately. Such a look says “look for sale” in Settings → Look; pick it to buy it or paste its key. A look’s key turns on only that look, not Jester Pro. Classic is always free. Uninstalling Jester frees the look’s device for another PC; for a lost PC, e-mail support.
 
 ### The Toolbar light knob
 
