@@ -1,6 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <!-- Jester's app icon, 0.11.1 Utopia style: an original jester's hat in polished aluminium with amber bells and a
-       cognac leather band, on a carbon tile with a machined rim and the sky-blue light under it. -->
   <defs>
     <radialGradient id="tile" cx=".5" cy=".38" r=".75"><stop offset="0" stop-color="#2d3036"/><stop offset=".6" stop-color="#16181c"/><stop offset="1" stop-color="#0a0b0d"/></radialGradient>
     <pattern id="weave" width="16" height="16" patternUnits="userSpaceOnUse">
@@ -15,7 +13,6 @@
   </defs>
   <rect x="16" y="16" width="480" height="480" rx="104" fill="url(#tile)"/>
   <rect x="16" y="16" width="480" height="480" rx="104" fill="url(#weave)"/>
-  <!-- the sky-blue light under the hat -->
   <ellipse cx="256" cy="414" rx="150" ry="24" fill="rgb(70,160,228)" opacity=".6" filter="url(#soft)"/>
   <rect x="23" y="23" width="466" height="466" rx="98" fill="none" stroke="url(#rim)" stroke-width="14"/>
   <g fill="none" stroke-linecap="round">
@@ -26,10 +23,8 @@
     <path d="M256 330 Q 238 118 348 122" stroke="#0b0c0e" stroke-width="96"/>
     <path d="M256 330 Q 238 118 348 122" stroke="url(#alu)" stroke-width="76"/>
   </g>
-  <!-- band: cognac leather with amber stitching -->
   <path d="M100 336 Q 256 296 412 336 L 412 408 Q 256 368 100 408 Z" fill="url(#band)" stroke="#0b0c0e" stroke-width="12" stroke-linejoin="round"/>
   <path d="M118 352 Q 256 316 394 352 M118 392 Q 256 356 394 392" fill="none" stroke="#FFB050" stroke-width="5" stroke-dasharray="14 10" opacity=".85"/>
-  <!-- bells -->
   <g stroke="#0b0c0e" stroke-width="10">
     <circle cx="76" cy="274" r="34" fill="url(#bell)"/>
     <circle cx="436" cy="274" r="34" fill="url(#bell)"/>
