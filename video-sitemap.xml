@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url><loc>https://jesterpdf.com/demo.html</loc><video:video>
+    <video:title>Jester PDF demo: the PDF editor for the AI era</video:title>
+    <video:description>A 45-second illustrated introduction to Jester PDF Free and Pro: editing, organizing, conversion, local AI-delegated PDF processing through MCP, user-controlled document access, and professional PDF tools.</video:description>
+    <video:thumbnail_loc>https://jesterpdf.com/media/Jester-PDF-demo-poster.jpg</video:thumbnail_loc>
+    <video:content_loc>https://jesterpdf.com/media/Jester-PDF-demo.mp4</video:content_loc>
+    <video:duration>45</video:duration>
+  </video:video></url>
+</urlset>

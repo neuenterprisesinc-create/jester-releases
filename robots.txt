@@ -55,3 +55,4 @@ Allow: /
 Disallow: /thanks.html
 
 Sitemap: https://jesterpdf.com/sitemap.xml
+Sitemap: https://jesterpdf.com/video-sitemap.xml

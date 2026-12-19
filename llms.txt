@@ -14,6 +14,7 @@
 
 - [Features, platforms and Free vs Pro](https://jesterpdf.com/features.html)
 - [AI apps](https://jesterpdf.com/ai-apps.html): connecting Jester and the 35 tools
+- [Jester PDF video explainer](https://jesterpdf.com/demo.html): a 45-second product tour and searchable transcript covering free editing, MCP delegation, document access controls and Pro features.
 - [Download](https://jesterpdf.com/download.html): Windows and Mac
 - [Full text](https://jesterpdf.com/llms-full.txt): features, Free vs Pro and every AI tool in one file
 

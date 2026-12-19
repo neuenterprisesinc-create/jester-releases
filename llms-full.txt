@@ -29,6 +29,17 @@ Jester PDF is a PDF reader and editor for Windows 10 and 11 and macOS 13 or late
 - PDF/A, Accessibility check, Guided actions, Measure, Encrypt with certificate: For archives, accessibility and engineering drawings.
 - AI Assistant and Pro tools for AI apps: Ask Claude about the PDF; let Claude or ChatGPT use the Pro tools too.
 
+## Jester PDF video explainer
+
+Watch: https://jesterpdf.com/demo.html. A 45-second illustrated introduction to Jester PDF Free and Pro: editing, organizing, conversion, local AI-delegated PDF processing through MCP, user-controlled document access, and professional PDF tools.
+
+- 0:00–0:05 — Meet Jester PDF: Edit PDFs yourself or delegate permitted work to a connected AI app. Windows and Mac; iPhone and Android app-store releases are coming soon.
+- 0:05–0:13 — Everyday PDF work is free: Edit text, images and forms, merge and split PDFs, OCR scans, convert Office documents, add a signature and annotate. The full searchable Help guide works offline.
+- 0:13–0:23 — Ask your AI; Jester processes the file: Jester is designed to work seamlessly with Claude and ChatGPT through MCP. In the illustrated example, an AI asks Jester to merge invoices; Jester processes them locally and returns the result. ChatGPT connector testing is in progress. The AI service may receive requested results.
+- 0:23–0:30 — Your documents, your control: Jester can use open PDFs or explicitly allowed folders. Review edits and use Undo. Saving, applying redactions and certificate signing require user approval. Jester does not upload PDFs to a Jester cloud; data requested by your AI follows that service’s own policies.
+- 0:30–0:39 — Jester PDF Pro: A one-time licence adds professional features including certificate signing using your own digital ID, permanent redaction, Bates numbering and blackline document comparison. No Jester subscription.
+- 0:39–0:45 — PDF work for the AI era: Start free on Windows or Mac. Add Pro when needed. Visit jesterpdf.com.
+
 ## MCP tools
 
 - list_open_pdfs: List the PDFs open in Jester: name, full path, page count, unsaved changes, and which one is in front.
