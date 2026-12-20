@@ -109,14 +109,14 @@ border-radius:12px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.65),0 0 0 
 .tag{display:inline-block;background:var(--amber);color:#1A0A03;font-size:12px;font-weight:800;border-radius:4px;padding:1px 7px;letter-spacing:.5px}
 .checks{list-style:none;padding:0}.checks li{position:relative;padding-left:28px;margin:.4em 0}.checks li::before{content:"";position:absolute;left:4px;top:.55em;width:12px;height:7px;border-left:2.5px solid var(--teal);border-bottom:2.5px solid var(--teal);transform:rotate(-45deg)}
 .prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:18px 0}
-.price{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.price{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px;color:var(--ink)}
 .price.best{border:2px solid var(--cognac);box-shadow:0 0 0 4px rgba(139,74,34,.12)}.price h3{margin:0;font-size:19px}
 .amt{font-size:34px;font-weight:800;line-height:1.1}.amt small{font-size:15px;font-weight:500;color:var(--inkmuted)}
 .was{color:var(--inkmuted);text-decoration:line-through;margin-left:6px;font-size:17px;font-weight:500}
 .total{color:var(--inkmuted);font-size:15px}.price .btn{margin-top:auto;text-align:center}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .skip{position:absolute;left:-999px;top:8px;background:#fff;color:var(--ink);padding:6px 10px;border-radius:4px;z-index:9}.skip:focus{left:8px}
-.tip{background:#E7F1F7;border-left:4px solid #2A8FD6;padding:8px 12px}.warn{background:#FBEEE2;border-left:4px solid var(--cognac);padding:8px 12px}
+.tip{background:#E7F1F7;border-left:4px solid #2A8FD6;padding:8px 12px;color:var(--ink)}.warn{background:#FBEEE2;border-left:4px solid var(--cognac);padding:8px 12px;color:var(--ink)}
 .keybox{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}
 .key{font:16px/1.4 Consolas,"Cascadia Mono",monospace;word-break:break-all;flex:1 1 260px}
 table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
