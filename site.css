@@ -86,11 +86,6 @@ border-radius:12px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.65),0 0 0 
 .m-tool i:nth-child(2)::after{animation-delay:.25s}.m-tool i:nth-child(3)::after{animation-delay:.5s}.m-tool i:nth-child(4)::after{animation-delay:.75s}.m-tool i:nth-child(5)::after{animation-delay:1s}.m-tool i:nth-child(6)::after{animation-delay:1.25s}.m-tool i:nth-child(7)::after{animation-delay:1.5s}
 @keyframes mglow{0%,30%,100%{opacity:.15}12%{opacity:1}}
 .mock{transition:transform .6s ease}.showcase:hover .mock{transform:perspective(1400px) rotateY(0) rotateX(0)}}
-.looks{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 16px}
-.looks input{position:absolute;opacity:0;pointer-events:none}
-.looks label{padding:6px 14px;border-radius:20px;border:1.5px solid var(--edge);cursor:pointer;font-weight:700;font-size:14px}
-.looks input:checked+label{background:var(--alu);color:var(--ink);border-color:transparent}
-.looks input:focus-visible+label{outline:3px solid var(--sky);outline-offset:2px}
 /* sections */
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:16px 0}
 .card{background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));border:1px solid var(--edge);border-radius:12px;padding:18px 20px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
@@ -133,3 +128,51 @@ footer a{color:#E2DCD1}
 @media (max-width:860px){.hero{grid-template-columns:1fr;gap:28px}.mock{transform:none}.m-body{height:200px}header{padding:10px 16px}.brand{font-size:16px}}
 @media (max-width:480px){.m-tab:not(.on),.m-word{display:none}.m-tool i:nth-child(n+6){display:none}nav{font-size:13.5px;gap:0}nav a{padding:5px 6px}}
 @media (forced-colors:active){.brand{color:LinkText;background:none}.btn{border:1px solid ButtonText}}
+
+/* the mockup takes turns: Cognac skin, then Classic (buttons above pick one and stop the turns) */
+.showcase>input{position:absolute;opacity:0;pointer-events:none}
+.looks{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 16px;border-radius:22px}
+.looks label{position:relative;isolation:isolate;padding:6px 14px;border-radius:20px;border:1.5px solid var(--edge);cursor:pointer;font-weight:700;font-size:14px;color:var(--text)}
+.looks label::before{content:"";position:absolute;inset:-1.5px;z-index:-1;border-radius:inherit;background:var(--alu);opacity:0}
+.looks label.vh{border:0;padding:0}
+#lk-auto:checked~.looks label[for=lk-cognac],#lk-cognac:checked~.looks label[for=lk-cognac],#lk-classic:checked~.looks label[for=lk-classic]{color:var(--ink)}
+#lk-auto:checked~.looks label[for=lk-cognac]::before,#lk-cognac:checked~.looks label[for=lk-cognac]::before,#lk-classic:checked~.looks label[for=lk-classic]::before{opacity:1}
+#lk-auto:focus-visible~.looks,#lk-cognac:focus-visible~.looks label[for=lk-cognac],#lk-classic:focus-visible~.looks label[for=lk-classic]{outline:3px solid var(--sky);outline-offset:3px}
+.lk-stage,.lk-caps{display:grid}.lk-stage>.mock,.lk-caps>span{grid-area:1/1}
+.lk-stage>.mock{display:flex;flex-direction:column}.lk-stage .m-body{flex:1 0 auto}
+.m-cognac{background:#26282C}
+.lk-caps>span:nth-child(2),#lk-classic:checked~figcaption>span:nth-child(1),#lk-classic:checked~.lk-stage .m-cognac{opacity:0}
+#lk-classic:checked~figcaption>span:nth-child(2){opacity:1}
+/* the Classic look (the app's plain look, light): grey bars, plain buttons, violet for what's selected */
+.m-classic{--m-view:#E9EBEF;background:#E9EBEF;color:#1D2026}
+.m-classic .m-tabs{background:#E9EBEF;border-bottom:1px solid #D5D9E0;gap:2px}
+.m-classic .m-hat,.m-classic .m-word{display:none}
+.m-classic .m-tab{color:#5D6470;font-weight:500;padding:7px 18px}
+.m-classic .m-tab.on{color:#1D2026;background:#F7F8FA;outline:0;box-shadow:inset 1px 0 #D5D9E0,inset -1px 0 #D5D9E0,inset 0 1px #D5D9E0}
+.m-classic .m-tool{background:#F7F8FA;box-shadow:inset 0 -1px 0 #D5D9E0;gap:4px}
+.m-classic .m-tool i{background:transparent;box-shadow:none}
+.m-classic .m-tool i::before{content:"";position:absolute;left:8px;top:5px;width:10px;height:10px;border:2px solid #5D6470;border-radius:3px;opacity:.7}
+.m-classic .m-tool i::after{display:none}
+.m-classic .m-tool i:nth-child(3){background:#DDD3F7;box-shadow:inset 0 0 0 1px #6B3FD4}
+.m-classic .m-tool i:nth-child(3)::before{border-color:#6B3FD4;opacity:1}
+.m-classic .m-bar{background:#FFFFFF;box-shadow:inset 0 -1px 0 #D5D9E0}
+.m-classic .m-bar::before,.m-classic .m-bar::after,.m-classic .m-side::after{display:none}
+.m-classic .m-name{font-family:Manrope,"Segoe UI",sans-serif;font-weight:700;font-size:12px;letter-spacing:0;text-transform:none}
+.m-classic .m-sw{background:transparent;padding:3px 0}
+.m-classic .m-sw i{border-color:#D5D9E0}
+.m-classic .m-sw i:nth-child(1){box-shadow:0 0 0 2px #6B3FD4}
+.m-classic .m-side{background:#F7F8FA;box-shadow:inset -1px 0 #D5D9E0}
+.m-classic .m-side i{background:#FFFFFF;opacity:1;box-shadow:0 0 0 1px #D5D9E0}
+.m-classic .m-side i:first-child{box-shadow:0 0 0 2px #6B3FD4}
+.m-classic .m-page{box-shadow:0 2px 10px rgba(0,0,0,.18)}
+@media (prefers-reduced-motion:no-preference){
+#lk-auto:checked~.lk-stage .m-cognac,#lk-auto:checked~figcaption>span:nth-child(1),#lk-auto:checked~.looks label[for=lk-cognac]::before{animation:lkfirst 16s ease-in-out infinite}
+#lk-auto:checked~figcaption>span:nth-child(2),#lk-auto:checked~.looks label[for=lk-classic]::before{animation:lksecond 16s ease-in-out infinite}
+#lk-auto:checked~.looks label[for=lk-cognac]{animation:lkinkfirst 16s ease-in-out infinite}
+#lk-auto:checked~.looks label[for=lk-classic]{animation:lkinksecond 16s ease-in-out infinite}
+.showcase:hover *,.showcase:hover *::before,.showcase:focus-within *,.showcase:focus-within *::before{animation-play-state:paused}
+.lk-stage .m-cognac,.lk-caps>span,.looks label,.looks label::before{transition:opacity .5s ease,color .5s ease}
+@keyframes lkfirst{0%,45%{opacity:1}50%,95%{opacity:0}100%{opacity:1}}
+@keyframes lksecond{0%,45%{opacity:0}50%,95%{opacity:1}100%{opacity:0}}
+@keyframes lkinkfirst{0%,45%{color:var(--ink)}50%,95%{color:var(--text)}100%{color:var(--ink)}}
+@keyframes lkinksecond{0%,45%{color:var(--text)}50%,95%{color:var(--ink)}100%{color:var(--text)}}}
