@@ -1,4 +1,4 @@
-# Jester PDF 0.21.2
+# Jester PDF 0.21.3
 
 Jester PDF is a PDF reader and editor for Windows 10 and 11 and macOS 13 or later, made in the USA by NeuEnterprises, Inc. It runs on the user's own computer and needs no account.
 
