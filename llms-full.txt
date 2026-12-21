@@ -1,4 +1,4 @@
-# Jester PDF 0.21.3
+# Jester PDF 0.21.4
 
 Jester PDF is a PDF reader and editor for Windows 10 and 11 and macOS 13 or later, made in the USA by NeuEnterprises, Inc. It runs on the user's own computer and needs no account.
 
@@ -10,19 +10,22 @@ Jester PDF is a PDF reader and editor for Windows 10 and 11 and macOS 13 or late
 - Page tools
 - Text and picture editing
 - Headers and footers
-- OCR
+- OCR: English built in; 51 other languages (Spanish, French, German, Chinese, Japanese, Arabic and more) as free one-time downloads in the app
 - Compress
 - Passwords
 - Office files to PDF
-- Versions
+- Versions: Each PDF keeps its own earlier copies, even after a rename or move (a Jester document number). Before you save a redacted PDF, Jester warns that earlier copies still hold the removed text and offers to delete them
 - Exports
-- A full Help guide built into Jester PDF Free: 153 how-to articles and answers, searchable as you type, with Show me and Export guide as PDF (the ? button or F1). Works offline.
+- AI activity light: On the status bar while AI apps are on: green when an AI app is connected, pulsing blue while it works, orange while it waits for your OK
+- Open new PDF downloads in Jester: Optional: a small pop-up offers each PDF you download, with Don’t show again; Jester can start hidden when you sign in
+- Default PDF app: Make Jester your PDF app, and go back to Acrobat or Edge in one click; on Windows, Jester confirms when the change has taken effect
+- A full Help guide built into Jester PDF Free: 156 how-to articles and answers, searchable as you type, with Show me and Export guide as PDF (the ? button or F1). Works offline.
 
 ## Jester Pro ($29 once for one licence, up to 3 devices, 30-day refund)
 
 - Sign with certificate, Certify, Document timestamp: Digital signatures Adobe Acrobat checks, with your Digital ID.
-- Compare: A blackline of two versions: added, deleted, changed and moved words.
-- Redaction: Mark, find and remove text, pictures and hidden data for good.
+- Compare: A blackline of two versions: added, deleted, changed and moved words. Asks first when one side is a redacted PDF, because the report would show the removed text.
+- Redaction: Mark, find and remove text, pictures and hidden data for good. Before saving, Jester names the other files that still hold the removed text (earlier copies, the original after Save As, Compare reports).
 - Bates numbers, Watermark, Background, Crop: Marks for court filings and contracts.
 - Prepare form, Find form fields: Build fillable forms with signature fields.
 - Replace all, web pages to PDF: Bigger jobs in one go.

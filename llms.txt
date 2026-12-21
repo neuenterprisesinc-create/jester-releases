@@ -2,13 +2,15 @@
 
 > Jester PDF (Jester for short) is a PDF reader and editor for Windows 10 and 11 and macOS 13 or later, made in the USA by NeuEnterprises, Inc. AI apps (Claude Desktop, Claude Code, Cowork, ChatGPT, Codex) can use it through MCP (36 tools) to read, fill, edit, sign, redact, merge, split, compress, OCR, compare and convert PDFs on the user's own computer. Jester Free costs nothing; Jester Pro is a one-time purchase ($29 for one licence at the launch price, normally $39, up to 3 devices) that adds professional tools.
 
-- Current version: 0.21.3. Downloads: Windows installer and Mac disk image (see Download).
+- Current version: 0.21.4. Downloads: Windows installer and Mac disk image (see Download).
 - Made in USA by NeuEnterprises, Inc.
 - iPhone and Android apps: coming soon. Browser extensions (Chrome, Edge, Firefox, Safari): coming soon.
-- Free: Reading, Comments, Fill & Sign, Page tools, Text and picture editing, Headers and footers, OCR, Compress, Passwords, Office files to PDF, Versions, Exports.
-- Help: A full Help guide built into Jester PDF Free: 153 how-to articles and answers, searchable as you type, with Show me and Export guide as PDF (the ? button or F1 in Jester). Works offline.
+- Free: Reading, Comments, Fill & Sign, Page tools, Text and picture editing, Headers and footers, OCR, Compress, Passwords, Office files to PDF, Versions, Exports, AI activity light, Open new PDF downloads in Jester, Default PDF app.
+- OCR: English built in; 51 other languages (Spanish, French, German, Chinese, Japanese, Arabic and more) as free one-time downloads in the app. The recognize_text tool for AI apps reads English.
+- Help: A full Help guide built into Jester PDF Free: 156 how-to articles and answers, searchable as you type, with Show me and Export guide as PDF (the ? button or F1 in Jester). Works offline.
 - Pro: Sign with certificate, Certify, Document timestamp; Compare; Redaction; Bates numbers, Watermark, Background, Crop; Prepare form, Find form fields; Replace all, web pages to PDF; PDF/A, Accessibility check, Guided actions, Measure, Encrypt with certificate; AI Assistant and Pro tools for AI apps.
 - Privacy: no account; PDFs stay on the computer; no analytics; PDF scripts never run; saving over a PDF always waits for the person.
+- AI apps: an AI light on Jester's status bar shows the person when an AI app is connected, working or waiting for approval.
 - Jester Pro is bought by the person on the Pricing page; AI apps can't buy it or handle licence keys. When a tool is part of Jester Pro, Jester says so.
 
 ## Docs
