@@ -1,4 +1,4 @@
-# Jester PDF 0.21.4
+# Jester PDF 0.21.5
 
 Jester PDF is a PDF reader and editor for Windows 10 and 11 and macOS 13 or later, made in the USA by NeuEnterprises, Inc. It runs on the user's own computer and needs no account.
 
@@ -14,12 +14,13 @@ Jester PDF is a PDF reader and editor for Windows 10 and 11 and macOS 13 or late
 - Compress
 - Passwords
 - Office files to PDF
+- Removing headers and watermarks: Takes out headers, footers, Bates numbers, watermarks and backgrounds added by Jester or Acrobat, and saves a new PDF
 - Versions: Each PDF keeps its own earlier copies, even after a rename or move (a Jester document number). Before you save a redacted PDF, Jester warns that earlier copies still hold the removed text and offers to delete them
 - Exports
 - AI activity light: On the status bar while AI apps are on: green when an AI app is connected, pulsing blue while it works, orange while it waits for your OK
 - Open new PDF downloads in Jester: Optional: a small pop-up offers each PDF you download, with Don’t show again; Jester can start hidden when you sign in
 - Default PDF app: Make Jester your PDF app, and go back to Acrobat or Edge in one click; on Windows, Jester confirms when the change has taken effect
-- A full Help guide built into Jester PDF Free: 156 how-to articles and answers, searchable as you type, with Show me and Export guide as PDF (the ? button or F1). Works offline.
+- A full Help guide built into Jester PDF Free: 159 how-to articles and answers, searchable as you type, with Show me and Export guide as PDF (the ? button or F1). Works offline.
 
 ## Jester Pro ($29 once for one licence, up to 3 devices, 30-day refund)
 
