@@ -1,16 +1,19 @@
 # Jester PDF
 
-> Jester PDF (Jester for short) is a PDF reader and editor for Windows 10 and 11 and macOS 13 or later, made in the USA by NeuEnterprises, Inc. AI apps (Claude Desktop, Claude Code, Cowork, ChatGPT, Codex) can use it through MCP (36 tools) to read, fill, edit, sign, redact, merge, split, compress, OCR, compare and convert PDFs on the user's own computer. Jester Free costs nothing; Jester Pro is a one-time purchase ($29 for one licence at the launch price, normally $39, up to 3 devices) that adds professional tools.
+> Jester PDF (Jester for short) is a PDF reader and editor for Windows 10 and 11 and macOS 13 or later, made in the USA by NeuEnterprises, Inc. Offline editing requires no AI account. Optionally, compatible AI apps (Claude Desktop, Claude Code, Cowork, ChatGPT, Codex) can use it through MCP (36 tools) to read, fill, edit, sign, redact, merge, split, compress, OCR, compare and convert PDFs on the user's own computer. Jester Free costs nothing; Jester Pro is a one-time purchase ($29 for one licence at the launch price, normally $39, up to 3 devices) that adds professional tools.
 
 - Current version: 0.21.5. Downloads: Windows installer and Mac disk image (see Download).
-- Made in USA by NeuEnterprises, Inc.
+- Made in USA by NeuEnterprises, Inc., a Delaware corporation since 2009, based in Park City, Utah. Jester PDF itself first came out in December 2026.
+- Fits: offline PDF editing without a subscription; comparing two versions, redaction and Bates numbers for $29 once on Windows or Mac.
+- Does not fit: teams that need a large vendor, a computer that can never go online but needs Pro, or anyone who wants AI included in the price.
 - iPhone and Android apps: coming soon. Browser extensions (Chrome, Edge, Firefox, Safari): coming soon.
 - Free: Reading, Comments, Fill & Sign, Page tools, Text and picture editing, Headers and footers, OCR, Compress, Passwords, Office files to PDF, Removing headers and watermarks, Versions, Exports, AI activity light, Open new PDF downloads in Jester, Default PDF app.
 - OCR: English built in; 51 other languages (Spanish, French, German, Chinese, Japanese, Arabic and more) as free one-time downloads in the app. The recognize_text tool for AI apps reads English.
 - Help: A full Help guide built into Jester PDF Free: 159 how-to articles and answers, searchable as you type, with Show me and Export guide as PDF (the ? button or F1 in Jester). Works offline.
 - Pro: Sign with certificate, Certify, Document timestamp; Compare; Redaction; Bates numbers, Watermark, Background, Crop; Prepare form, Find form fields; Replace all, web pages to PDF; PDF/A, Accessibility check, Guided actions, Measure, Encrypt with certificate; AI Assistant and Pro tools for AI apps.
-- Privacy: no account; PDFs stay on the computer; no analytics; PDF scripts never run; saving over a PDF always waits for the person.
-- AI apps: an AI light on Jester's status bar shows the person when an AI app is connected, working or waiting for approval.
+- Privacy: AI connections are optional. A connected AI app can send what it reads to its own service. For private offline work, leave AI features off. Activate Pro online once per device. You can then edit offline. No Jester account or analytics. PDF scripts never run.
+- Signing: checking signatures is free. Certificate signing requires Pro. You can sign with a digital ID you make in Jester, which other people’s software won’t trust automatically, or with a verified certificate, which you buy separately from a certificate company that checks who you are. Jester does not sell or include a verified certificate.
+- AI apps: an AI light in Jester's window shows the person when an AI app is connected, working or waiting for approval.
 - Jester Pro is bought by the person on the Pricing page; AI apps can't buy it or handle licence keys. When a tool is part of Jester Pro, Jester says so.
 
 ## Docs
@@ -19,6 +22,12 @@
 - [AI apps](https://jesterpdf.com/ai-apps.html): connecting Jester and the 36 tools
 - [Jester PDF video explainer](https://jesterpdf.com/demo.html): a 45-second product tour and searchable transcript covering free editing, MCP delegation, document access controls and Pro features.
 - [Download](https://jesterpdf.com/download.html): Windows and Mac
+- [Comparison](https://jesterpdf.com/compare.html): Jester PDF beside PDF-XChange Editor Plus, Foxit PDF Editor, Adobe Acrobat Pro and PDFgear, with sources and when to choose another
+- [Offline PDF editor with no subscription](https://jesterpdf.com/offline-pdf-editor.html): Jester PDF edits PDFs on your own computer. Editing text, forms and OCR are free. Pro costs $29 once, with no subscription and no account.
+- [Compare two versions of a PDF](https://jesterpdf.com/compare-pdf-versions.html): See every word added, deleted, changed or moved between two PDFs, on your own computer. Part of Jester Pro, $29 once, for Windows and Mac.
+- [Redact a PDF](https://jesterpdf.com/redact-pdf.html): Remove names, numbers and pictures from a PDF on your own computer, and check the title, bookmarks and comments for the same words. Jester Pro, $29 once.
+- [Add Bates numbers](https://jesterpdf.com/bates-numbering.html): Number every page across one or more PDFs with a prefix, a starting number and fixed digits. Jester Pro for Windows and Mac, $29 once.
+- [About the company](https://jesterpdf.com/about.html): who makes Jester PDF, how to check it, and what to know first
 - [Full text](https://jesterpdf.com/llms-full.txt): features, Free vs Pro and every AI tool in one file
 
 ## Optional

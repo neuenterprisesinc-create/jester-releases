@@ -1,15 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://jesterpdf.com/index.html</loc></url>
-<url><loc>https://jesterpdf.com/features.html</loc></url>
-<url><loc>https://jesterpdf.com/buy.html</loc></url>
-<url><loc>https://jesterpdf.com/licence.html</loc></url>
-<url><loc>https://jesterpdf.com/refunds.html</loc></url>
-<url><loc>https://jesterpdf.com/privacy.html</loc></url>
-<url><loc>https://jesterpdf.com/terms.html</loc></url>
-<url><loc>https://jesterpdf.com/support.html</loc></url>
-<url><loc>https://jesterpdf.com/download.html</loc></url>
-<url><loc>https://jesterpdf.com/ai-apps.html</loc></url>
-<url><loc>https://jesterpdf.com/ai-features.html</loc></url>
-<url><loc>https://jesterpdf.com/demo.html</loc></url>
+<url><loc>https://jesterpdf.com/index.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://jesterpdf.com/offline-pdf-editor.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://jesterpdf.com/compare-pdf-versions.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://jesterpdf.com/redact-pdf.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://jesterpdf.com/bates-numbering.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://jesterpdf.com/about.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://jesterpdf.com/features.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://jesterpdf.com/compare.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://jesterpdf.com/buy.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://jesterpdf.com/licence.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://jesterpdf.com/refunds.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://jesterpdf.com/privacy.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://jesterpdf.com/terms.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://jesterpdf.com/support.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://jesterpdf.com/download.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://jesterpdf.com/ai-apps.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://jesterpdf.com/ai-features.html</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://jesterpdf.com/demo.html</loc><lastmod>2026-12-27</lastmod></url>
 </urlset>

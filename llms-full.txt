@@ -2,6 +2,10 @@
 
 Jester PDF is a PDF reader and editor for Windows 10 and 11 and macOS 13 or later, made in the USA by NeuEnterprises, Inc. It runs on the user's own computer and needs no account.
 
+Activate Pro online once per device. You can then edit offline.
+AI connections are optional. A connected AI app can send what it reads to its own service. For private offline work, leave AI features off.
+External AI services may cost extra. Signature checks are free. Pro adds certificate signing. You can sign with a digital ID you make in Jester, which other people’s software won’t trust automatically, or with a verified certificate, which you buy separately from a certificate company that checks who you are. Jester does not sell or include a verified certificate.
+
 ## Jester Free
 
 - Reading
@@ -17,14 +21,14 @@ Jester PDF is a PDF reader and editor for Windows 10 and 11 and macOS 13 or late
 - Removing headers and watermarks: Takes out headers, footers, Bates numbers, watermarks and backgrounds added by Jester or Acrobat, and saves a new PDF
 - Versions: Each PDF keeps its own earlier copies, even after a rename or move (a Jester document number). Before you save a redacted PDF, Jester warns that earlier copies still hold the removed text and offers to delete them
 - Exports
-- AI activity light: On the status bar while AI apps are on: green when an AI app is connected, pulsing blue while it works, orange while it waits for your OK
+- AI activity light: In Jester’s window while AI apps are on: green when an AI app is connected, pulsing blue while it works, orange while it waits for your OK
 - Open new PDF downloads in Jester: Optional: a small pop-up offers each PDF you download, with Don’t show again; Jester can start hidden when you sign in
 - Default PDF app: Make Jester your PDF app, and go back to Acrobat or Edge in one click; on Windows, Jester confirms when the change has taken effect
 - A full Help guide built into Jester PDF Free: 159 how-to articles and answers, searchable as you type, with Show me and Export guide as PDF (the ? button or F1). Works offline.
 
 ## Jester Pro ($29 once for one licence, up to 3 devices, 30-day refund)
 
-- Sign with certificate, Certify, Document timestamp: Digital signatures Adobe Acrobat checks, with your Digital ID.
+- Sign with certificate, Certify, Document timestamp: Digital signatures Adobe Acrobat checks, with your Digital ID. You can sign with a digital ID you make in Jester, which other people’s software won’t trust automatically, or with a verified certificate, which you buy separately from a certificate company that checks who you are.
 - Compare: A blackline of two versions: added, deleted, changed and moved words. Asks first when one side is a redacted PDF, because the report would show the removed text.
 - Redaction: Mark, find and remove text, pictures and hidden data for good. Before saving, Jester names the other files that still hold the removed text (earlier copies, the original after Save As, Compare reports).
 - Bates numbers, Watermark, Background, Crop: Marks for court filings and contracts.
@@ -43,6 +47,29 @@ Watch: https://jesterpdf.com/demo.html. A 45-second illustrated introduction to 
 - 0:23–0:30 — Your documents, your control: Jester can use open PDFs or explicitly allowed folders. Review edits and use Undo. Saving, applying redactions and certificate signing require user approval. Jester does not upload PDFs to a Jester cloud; data requested by your AI follows that service’s own policies.
 - 0:30–0:39 — Jester PDF Pro: A one-time licence adds professional features including certificate signing using your own digital ID, permanent redaction, Bates numbering and blackline document comparison. No Jester subscription.
 - 0:39–0:45 — PDF work for the AI era: Start free on Windows or Mac. Add Pro when needed. Visit jesterpdf.com.
+
+## Common questions
+
+- Who is Jester PDF for? People and small offices who edit PDFs on their own computer and don’t want a subscription. Pro is for those who also compare drafts, redact details or number exhibits.
+- What does it cost? Jester Free costs nothing. Jester Pro is $29 once (launch price, normally $39), on up to 3 devices, with a 30-day refund.
+- Do I need AI to use it? No. Every tool except the AI Assistant and Translate works without AI. You can connect an AI app such as Claude if you want help.
+- Who makes it? NeuEnterprises, Inc., a Delaware corporation since 2009, based in Park City, Utah. Jester PDF itself is new: it first came out in December 2026. About us.
+- Is there a PDF editor I can buy once instead of paying every month? Yes. Jester Pro is $29 once (launch price, normally $39), on up to 3 devices. Updates to version 1.x are included. PDF-XChange Editor Plus and Foxit PDF Editor also sell one-time licences.
+- Does Jester PDF upload my files? Jester opens, edits and saves PDFs on your computer. If you turn on an AI feature or connect an AI app, the text it reads goes to that AI service.
+- Can I use it on a computer that is never online? Jester Free works there once it is installed. Jester Pro has to be turned on over the internet once per device.
+- Does the free version add a watermark? No. Jester Free has no watermark, no time limit and no account.
+- Can I compare two PDFs without uploading them? Yes. Jester Pro compares them on your own computer.
+- Can I compare scanned PDFs? Yes. Jester reads scanned pages with text recognition first. Clean, straight scans work better.
+- Can I send the result to someone who doesn’t have Jester? Yes. Export report… saves the comparison as an ordinary PDF.
+- Is comparing PDFs free in Jester? No. Compare is part of Jester Pro, which is $29 once (launch price, normally $39), on up to 3 devices.
+- Is redaction in Jester permanent? Yes, once you apply it and save. The words and picture areas are removed from the saved file. Until you save, Undo can bring them back.
+- Can I redact a PDF without uploading it? Yes. Jester Pro redacts on your own computer.
+- Does Jester check for names left in bookmarks or comments? Yes. When you save a redacted PDF, it lists the title, bookmarks, comments, form entries and other places that still have the same words.
+- Is there a free way to redact a PDF? PDFgear offers redaction free on Windows. In Jester, redaction is part of Pro. Whichever you use, search the finished file for the removed words.
+- Can I number several PDFs in one run? Yes. The numbers carry on from one PDF to the next.
+- Can I choose the prefix and the starting number? Yes, along with the number of digits and the position on the page.
+- Can I remove Bates numbers later? Yes, if Jester or Acrobat added them. That tool is free.
+- What does Bates numbering cost in Jester? It is part of Jester Pro, which is $29 once (launch price, normally $39), on up to 3 devices.
 
 ## MCP tools
 
